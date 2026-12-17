@@ -34,7 +34,7 @@ typedef struct s_dev {
 int main(void)
 {
     t_dev dan = {
-        .name    = "Daniele \"Dan\" Ridolfo",
+        .name    = "Daniele Ridolfo",
         .role    = "Developer",
         .school  = "42",
         .langs   = {"C", "C++", "Python"},
